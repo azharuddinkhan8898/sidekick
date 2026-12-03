@@ -1,0 +1,20 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          { "type": "command", "command": ". \"${CLAUDE_PLUGIN_ROOT}/cli/with-node.cmd\" \"${CLAUDE_PLUGIN_ROOT}/hooks/stop-hook.js\"", "timeout": 2 }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          { "type": "command", "command": ". \"${CLAUDE_PLUGIN_ROOT}/cli/with-node.cmd\" \"${CLAUDE_PLUGIN_ROOT}/hooks/activity-hook.js\"", "async": true, "timeout": 5 }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+{ "config": { "defaultEnv": "local", "envs": { "local": { "url": "http://localhost:3000/" } } },
+  "style": { "quote": "single", "indent": 2, "semi": false, "trailingComma": "none" } }

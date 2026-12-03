@@ -1,0 +1,32 @@
+<!doctype html>
+<!--
+  live-check's React Router 5 page: the real react-router-dom UMD build (from the same node_modules as the
+  React 17 builds), a MemoryRouter at /boards/42, and one <Route path="/boards/:id">. A pick inside the route
+  must come back from sidekick:react-router with that path and its params. Padded clear of the pick bar.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sidekick router fixture</title>
+  <style>
+    body { font: 14px -apple-system, sans-serif; margin: 0; padding: 120px 40px 40px; background: #f4f5f7; }
+    .board { background: #fff; border: 1px solid #dcdfe5; border-radius: 10px; padding: 18px; max-width: 420px; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="/react.development.js"></script>
+  <script src="/react-dom.development.js"></script>
+  <script src="/react-router-dom.js"></script>
+  <script>
+    var e = React.createElement
+    var R = ReactRouterDOM
+    function Board (props) {
+      return e('div', { className: 'board', 'data-testid': 'router-board' }, 'Board ' + props.match.params.id)
+    }
+    ReactDOM.render(
+      e(R.MemoryRouter, { initialEntries: ['/boards/42'] }, e(R.Route, { path: '/boards/:id', component: Todo })),
+      document.getElementById('root'))
+  </script>
+</body>
+</html>

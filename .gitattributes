@@ -1,0 +1,14 @@
+# One set of line endings on every OS. Git for Windows checks text out as CRLF by default
+# (core.autocrlf=true), which breaks the shell scripts ("$'\r': command not found") and changes the
+# player's source hash. Binary files (zips, images) are detected and left alone.
+* text=auto eol=lf
+
+# The launchers, explicitly: each is read by sh, and with-node.cmd by cmd.exe as well, which handles LF
+# as long as it has no labels or goto (see the file).
+plugins/sidekick/bin/sidekick text eol=lf
+plugins/sidekick/cli/with-node text eol=lf
+*.cmd text eol=lf
+*.sh text eol=lf
+
+*.zip binary
+*.png binary

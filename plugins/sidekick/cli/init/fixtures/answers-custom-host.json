@@ -1,0 +1,21 @@
+{
+  "config": {
+    "name": "Todo App",
+    "defaultEnv": "local",
+    "envs": {
+      "local": {
+        "url": "http://local.todoapp.test:3000/todos",
+        "assetOrigins": ["http://localhost:3001"],
+        "hostsCheck": true,
+        "devServer": { "command": "cd web && npm run dev", "readyUrl": "http://local.todoapp.test:3000/", "timeoutMs": 180000 },
+        "auth": "./auth.js"
+      },
+      "staging": { "url": "https://staging.todoapp.test/" }
+    },
+    "dataLayers": ["appDataLayer"],
+    "serverGlobals": ["__APP_DATA__"],
+    "probes": ["sidekick:react-router", "./probes/feature-flags.js"],
+    "export": { "dir": "e2e/tests", "template": "./export-template.js" }
+  },
+  "style": { "quote": "single", "indent": 2, "semi": false, "trailingComma": "none" }
+}

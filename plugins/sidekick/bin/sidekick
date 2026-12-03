@@ -1,0 +1,10 @@
+#!/bin/sh
+# The plugin's bin/ is on the Bash tool's PATH, so this file is the `sidekick` command (macOS, Linux, and
+# Git Bash on Windows). Its only sibling is sidekick.cmd, the same command for PowerShell and cmd.exe; it
+# has no execute bit, so on macOS and Linux it is never a command. The CLI itself lives in ../cli/.
+# A shell script rather than `#!/usr/bin/env node`: Claude Code's own PATH often has no node (see
+# ../cli/with-node.cmd), and the shebang then failed with "env: node: No such file or directory".
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+# Through sh, not by executing the launcher: VS Code's installed copy of the plugin (GitHub Copilot) drops
+# execute bits, and sh needs none. `exec` either way, so the exit code passes straight through.
+exec /bin/sh "$here/../cli/with-node.cmd" "$here/../cli/sidekick.js" "$@"

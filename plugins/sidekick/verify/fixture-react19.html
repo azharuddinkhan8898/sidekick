@@ -1,0 +1,42 @@
+<!doctype html>
+<!--
+  live-check's React 19 dev page (spec §15, §16.1). Each Item is a component returning an <li>, so the
+  list creates more than 10,000 elements in one render: past that, React 19.2 hands out its placeholder
+  owner stack (`recentlyCreatedOwnerStacks`). "Only the last" re-renders a single fresh item more than a
+  second later, after React has reset the counter, so that one has a real stack again.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sidekick React 19 fixture</title>
+  <!-- In pick mode the panel's pick bar spans the top of the viewport: keep every pick target below it. -->
+  <style>body { padding-top: 120px }</style>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="/react19-bundle.js"></script>
+  <script>
+    var e = React.createElement
+    var COUNT = 10050
+    function Item(props) {
+      return e('li', { 'data-testid': props.testid }, 'item ' + props.n)
+    }
+    function List() {
+      var only = React.useState(false)
+      var items = []
+      if (!only[0]) for (var i = 0; i < COUNT; i += 1) items.push(e(Item, { key: i, n: i, testid: i === 0 ? 'r19-first' : i === COUNT - 1 ? 'r19-last' : undefined }))
+      else items.push(e(Item, { key: 'fresh', n: COUNT - 1, testid: 'r19-last' }))
+      return e('div', null,
+        e('button', { 'data-testid': 'r19-only-last', onClick: function () { only[1](true) } }, 'Only the last'),
+        e('ul', null, items))
+    }
+    // The source ladder takes the nearest fiber with a real stack, and List's own element would be one.
+    // So the counter is spent before List's element is made, and the first render waits past React's
+    // one-second reset: inside it Items #0-#9999 get real stacks again, while the last item, its <ul>
+    // and List itself have only the placeholder.
+    for (var spent = 0; spent < COUNT; spent += 1) e('i')
+    var list = e(List)
+    setTimeout(function () { ReactDOMClient.createRoot(document.getElementById('root')).render(list) }, 1100)
+  </script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "sidekick",
+  "displayName": "Sidekick",
+  "version": "0.42.0",
+  "description": "Claude inside your running React app: pick an element, send an instruction, let Claude inspect and drive the page, record and replay flows.",
+  "author": { "name": "Azharuddin Khan" },
+  "keywords": ["react", "browser", "chrome-extension", "playwright", "qa", "dev-tools"]
+}

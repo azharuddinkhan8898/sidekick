@@ -1,0 +1,267 @@
+{
+  "library": "react-router",
+  "version": "6.23.0",
+  "react": "18.3.1",
+  "project": "~/projects/ui-kit",
+  "capturedAt": "2026-10-16",
+  "values": {
+    "route": {
+      "type": "object",
+      "class": "Object",
+      "keys": {
+        "outlet": {
+          "type": "null"
+        },
+        "matches": {
+          "type": "array",
+          "length": 1,
+          "items": [
+            {
+              "type": "object",
+              "class": "Object",
+              "keys": {
+                "params": {
+                  "type": "object",
+                  "class": "Object",
+                  "keys": {
+                    "id": {
+                      "type": "string",
+                      "value": "42"
+                    }
+                  },
+                  "methods": []
+                },
+                "pathname": {
+                  "type": "string",
+                  "value": "/boards/42"
+                },
+                "pathnameBase": {
+                  "type": "string",
+                  "value": "/boards/42"
+                },
+                "route": {
+                  "type": "object",
+                  "class": "Object",
+                  "keys": {
+                    "id": {
+                      "type": "string",
+                      "value": "0"
+                    },
+                    "caseSensitive": {
+                      "type": "undefined"
+                    },
+                    "element": {
+                      "type": "object",
+                      "class": "Object",
+                      "keys": {
+                        "$$typeof": {
+                          "type": "symbol",
+                          "value": "Symbol(react.element)"
+                        },
+                        "type": {
+                          "type": "function"
+                        },
+                        "key": {
+                          "type": "null"
+                        },
+                        "ref": {
+                          "type": "null"
+                        },
+                        "props": {
+                          "type": "object",
+                          "class": "Object",
+                          "keys": [
+                            "contexts",
+                            "sink"
+                          ],
+                          "methods": []
+                        },
+                        "_owner": {
+                          "type": "null"
+                        },
+                        "_store": {
+                          "type": "object",
+                          "class": "Object",
+                          "keys": [],
+                          "methods": []
+                        }
+                      },
+                      "methods": []
+                    },
+                    "Component": {
+                      "type": "undefined"
+                    },
+                    "index": {
+                      "type": "undefined"
+                    },
+                    "path": {
+                      "type": "string",
+                      "value": "/boards/:id"
+                    },
+                    "loader": {
+                      "type": "undefined"
+                    },
+                    "action": {
+                      "type": "undefined"
+                    },
+                    "errorElement": {
+                      "type": "undefined"
+                    },
+                    "ErrorBoundary": {
+                      "type": "undefined"
+                    },
+                    "hasErrorBoundary": {
+                      "type": "boolean",
+                      "value": false
+                    },
+                    "shouldRevalidate": {
+                      "type": "undefined"
+                    },
+                    "handle": {
+                      "type": "undefined"
+                    },
+                    "lazy": {
+                      "type": "undefined"
+                    }
+                  },
+                  "methods": []
+                }
+              },
+              "methods": []
+            }
+          ]
+        },
+        "isDataRoute": {
+          "type": "boolean",
+          "value": false
+        }
+      },
+      "methods": []
+    },
+    "location": {
+      "type": "object",
+      "class": "Object",
+      "keys": {
+        "location": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "pathname": {
+              "type": "string",
+              "value": "/boards/42"
+            },
+            "search": {
+              "type": "string",
+              "value": ""
+            },
+            "hash": {
+              "type": "string",
+              "value": ""
+            },
+            "state": {
+              "type": "null"
+            },
+            "key": {
+              "type": "string",
+              "value": "default"
+            }
+          },
+          "methods": []
+        },
+        "navigationType": {
+          "type": "string",
+          "value": "POP"
+        }
+      },
+      "methods": []
+    },
+    "navigation": {
+      "type": "object",
+      "class": "Object",
+      "keys": {
+        "basename": {
+          "type": "string",
+          "value": "/"
+        },
+        "navigator": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "index": {
+              "type": "number",
+              "value": 0
+            },
+            "action": {
+              "type": "string",
+              "value": "POP"
+            },
+            "location": {
+              "type": "object",
+              "class": "Object",
+              "keys": {
+                "pathname": {
+                  "type": "string",
+                  "value": "/boards/42"
+                },
+                "search": {
+                  "type": "string",
+                  "value": ""
+                },
+                "hash": {
+                  "type": "string",
+                  "value": ""
+                },
+                "state": {
+                  "type": "null"
+                },
+                "key": {
+                  "type": "string",
+                  "value": "default"
+                }
+              },
+              "methods": []
+            },
+            "createHref": {
+              "type": "function"
+            },
+            "createURL": {
+              "type": "function"
+            },
+            "encodeLocation": {
+              "type": "function"
+            },
+            "push": {
+              "type": "function"
+            },
+            "replace": {
+              "type": "function"
+            },
+            "go": {
+              "type": "function"
+            },
+            "listen": {
+              "type": "function"
+            }
+          },
+          "methods": []
+        },
+        "static": {
+          "type": "boolean",
+          "value": false
+        },
+        "future": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "v7_relativeSplatPath": {
+              "type": "boolean",
+              "value": false
+            }
+          },
+          "methods": []
+        }
+      },
+      "methods": []
+    }
+  }
+}

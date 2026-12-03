@@ -1,0 +1,39 @@
+{
+  "library": "react-redux",
+  "version": "5.1.2",
+  "react": "16.14.0",
+  "project": "~/projects/todo-legacy",
+  "capturedAt": "2026-10-16",
+  "provider": "Provider",
+  "values": {
+    "providerProps": {
+      "type": "object",
+      "class": "Object",
+      "keys": {
+        "store": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "dispatch": {
+              "type": "function"
+            },
+            "subscribe": {
+              "type": "function"
+            },
+            "getState": {
+              "type": "function"
+            },
+            "replaceReducer": {
+              "type": "function"
+            },
+            "@@observable": {
+              "type": "function"
+            }
+          },
+          "methods": []
+        }
+      },
+      "methods": []
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "library": "@tanstack/react-query",
+  "version": "5.90.19",
+  "react": "18.2.0",
+  "project": "~/projects/todo-login",
+  "capturedAt": "2026-10-16",
+  "values": {
+    "contextValue": {
+      "type": "object",
+      "class": "QueryClient",
+      "keys": {},
+      "methods": [
+        "cancelQueries",
+        "clear",
+        "defaultMutationOptions",
+        "defaultQueryOptions",
+        "ensureInfiniteQueryData",
+        "ensureQueryData",
+        "fetchInfiniteQuery",
+        "fetchQuery",
+        "getDefaultOptions",
+        "getMutationCache",
+        "getMutationDefaults",
+        "getQueriesData",
+        "getQueryCache",
+        "getQueryData",
+        "getQueryDefaults",
+        "getQueryState",
+        "invalidateQueries",
+        "isFetching",
+        "isMutating",
+        "mount",
+        "prefetchInfiniteQuery",
+        "prefetchQuery",
+        "refetchQueries",
+        "removeQueries",
+        "resetQueries",
+        "resumePausedMutations",
+        "setDefaultOptions",
+        "setMutationDefaults",
+        "setQueriesData",
+        "setQueryData",
+        "setQueryDefaults",
+        "unmount"
+      ]
+    },
+    "query": {
+      "type": "object",
+      "class": "Query",
+      "keys": {
+        "options": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "queryKey": {
+              "type": "array",
+              "length": 1,
+              "items": [
+                {
+                  "type": "string",
+                  "value": "boards"
+                }
+              ]
+            },
+            "_defaulted": {
+              "type": "boolean",
+              "value": true
+            },
+            "queryHash": {
+              "type": "string",
+              "value": "[\"boards\"]"
+            },
+            "refetchOnReconnect": {
+              "type": "boolean",
+              "value": true
+            },
+            "throwOnError": {
+              "type": "boolean",
+              "value": false
+            }
+          },
+          "methods": []
+        },
+        "gcTime": {
+          "type": "number",
+          "value": null
+        },
+        "observers": {
+          "type": "array",
+          "length": 0,
+          "items": []
+        },
+        "queryKey": {
+          "type": "array",
+          "length": 1,
+          "items": [
+            {
+              "type": "string",
+              "value": "boards"
+            }
+          ]
+        },
+        "queryHash": {
+          "type": "string",
+          "value": "[\"boards\"]"
+        },
+        "state": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "data": {
+              "type": "array",
+              "length": 1,
+              "items": [
+                {
+                  "type": "object",
+                  "class": "Object",
+                  "keys": {
+                    "id": {
+                      "type": "number",
+                      "value": 42
+                    }
+                  },
+                  "methods": []
+                }
+              ]
+            },
+            "dataUpdateCount": {
+              "type": "number",
+              "value": 1
+            },
+            "dataUpdatedAt": {
+              "type": "number",
+              "value": 1792142971396
+            },
+            "error": {
+              "type": "null"
+            },
+            "errorUpdateCount": {
+              "type": "number",
+              "value": 0
+            },
+            "errorUpdatedAt": {
+              "type": "number",
+              "value": 0
+            },
+            "fetchFailureCount": {
+              "type": "number",
+              "value": 0
+            },
+            "fetchFailureReason": {
+              "type": "null"
+            },
+            "fetchMeta": {
+              "type": "null"
+            },
+            "isInvalidated": {
+              "type": "boolean",
+              "value": false
+            },
+            "status": {
+              "type": "string",
+              "value": "success"
+            },
+            "fetchStatus": {
+              "type": "string",
+              "value": "idle"
+            }
+          },
+          "methods": []
+        }
+      },
+      "methods": [
+        "addObserver",
+        "cancel",
+        "clearGcTimeout",
+        "destroy",
+        "fetch",
+        "getObserversCount",
+        "invalidate",
+        "isActive",
+        "isDisabled",
+        "isStale",
+        "isStaleByTime",
+        "isStatic",
+        "onFocus",
+        "onOnline",
+        "optionalRemove",
+        "removeObserver",
+        "reset",
+        "scheduleGc",
+        "setData",
+        "setOptions",
+        "setState",
+        "updateGcTime"
+      ]
+    }
+  }
+}

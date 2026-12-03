@@ -1,0 +1,102 @@
+{
+  "manifest_version": 3,
+  "name": "Sidekick",
+  "version": "0.34.0",
+  "description": "Pick an element in your app and talk to Claude about it.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiqV5IUYGK6ataYne1ozJqGetGPvID1Rj7NjkJv81SPn6W1yoHfePVvNvlKh6RY+9wKRV2aJmqSxyKtvDL3sS/qfe1LRD8KfGYewCi2n6LYzejAtIaB3fYcfT8bg8eoMiR/Vbjcu7xCC8kt/Vkc7G5eN7JzY39Up8gBj0RXPWFm9ybXu08k3XKbxg/UfrI8YIIymHfA54NMO5kIxucVt+c34UdOuhpuphjKue1mCVHlrqytbbxQXF07zBAes3Ny+9x3CthFVIJsl2YWJCyvAAeCGqC/8fzn12G1Yeatbup2C/HP1e/YhrorkfyWXubHJAgwVYj2jY5tL7fAWdv42/hwIDAQAB",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:4599/*",
+    "http://localhost:3000/*"
+  ],
+  "background": {
+    "service_worker": "sw.js"
+  },
+  "action": {
+    "default_title": "Toggle Sidekick panel"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://localhost:3000/*"
+      ],
+      "world": "MAIN",
+      "js": [
+        "session-config.js",
+        "plain.js",
+        "observe.js",
+        "runtime.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "http://localhost:3000/*"
+      ],
+      "world": "MAIN",
+      "js": [
+        "plain.js",
+        "probe.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "http://localhost:3000/*"
+      ],
+      "js": [
+        "session-config.js",
+        "vendor/marked.min.js",
+        "vendor/purify.min.js",
+        "plain.js",
+        "markdown.js",
+        "panel-css.js",
+        "pick.js",
+        "capture.js",
+        "consent.js",
+        "scroll.js",
+        "pending.js",
+        "message-order.js",
+        "activity.js",
+        "router.js",
+        "selectors.js",
+        "list-detect.js",
+        "record-ui.js",
+        "variable-ui.js",
+        "checkpoint-ui.js",
+        "input-ui.js",
+        "rows-text.js",
+        "run-table-ui.js",
+        "folder-dnd.js",
+        "record.js",
+        "session-actions.js",
+        "replay-link.js",
+        "settings-ui.js",
+        "panel.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "http://localhost:3000/*"
+      ],
+      "world": "MAIN",
+      "js": [
+        "session-config.js",
+        "vendor/rrweb-record.min.js",
+        "replay-rules.js",
+        "replay-record.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}

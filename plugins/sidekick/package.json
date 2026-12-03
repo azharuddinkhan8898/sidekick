@@ -1,0 +1,12 @@
+{
+  "name": "sidekick",
+  "private": true,
+  "description": "Sidekick plugin: bridge, extension, CLI, MCP server and hooks. No runtime dependencies.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test \"bridge/*.test.js\" \"cli/**/*.test.js\" \"hooks/*.test.js\" \"extension/*.test.js\" \"mcp/*.test.js\" \"test/*.test.js\" \"probes/**/*.test.js\""
+  },
+  "sidekick": {
+    "playwrightCoreVersion": "1.64.1"
+  }
+}

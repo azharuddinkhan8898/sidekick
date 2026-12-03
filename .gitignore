@@ -1,0 +1,13 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Local Claude state (per-user, not part of the plugin)
+.claude/
+
+# Local superpowers brainstorm state
+.superpowers/

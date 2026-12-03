@@ -1,0 +1,77 @@
+{
+  "library": "react-redux",
+  "version": "9.3.0",
+  "react": "19.2.7",
+  "project": "~/projects/todo-next",
+  "capturedAt": "2026-10-16",
+  "values": {
+    "contextValue": {
+      "type": "object",
+      "class": "Object",
+      "keys": {
+        "store": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "dispatch": {
+              "type": "function"
+            },
+            "subscribe": {
+              "type": "function"
+            },
+            "getState": {
+              "type": "function"
+            },
+            "replaceReducer": {
+              "type": "function"
+            },
+            "@@observable": {
+              "type": "function"
+            }
+          },
+          "methods": []
+        },
+        "subscription": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "addNestedSub": {
+              "type": "function"
+            },
+            "notifyNestedSubs": {
+              "type": "function"
+            },
+            "handleChangeWrapper": {
+              "type": "function"
+            },
+            "isSubscribed": {
+              "type": "function"
+            },
+            "trySubscribe": {
+              "type": "function"
+            },
+            "tryUnsubscribe": {
+              "type": "function"
+            },
+            "getListeners": {
+              "type": "function"
+            }
+          },
+          "methods": []
+        },
+        "getServerState": {
+          "type": "undefined"
+        },
+        "stabilityCheck": {
+          "type": "string",
+          "value": "once"
+        },
+        "identityFunctionCheck": {
+          "type": "string",
+          "value": "once"
+        }
+      },
+      "methods": []
+    }
+  }
+}

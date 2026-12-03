@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# Built by fixtures/make.cjs before the tests run; never committed.
+fixtures/.generated/

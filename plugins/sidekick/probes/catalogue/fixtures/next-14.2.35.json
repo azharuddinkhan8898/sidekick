@@ -1,0 +1,21 @@
+{
+  "library": "next",
+  "version": "14.2.35",
+  "project": "~/projects/todo-login",
+  "capturedAt": "2026-10-16",
+  "contexts": [
+    "AmpStateContext",
+    "AppRouterContext",
+    "GlobalLayoutRouterContext",
+    "HeadManagerContext",
+    "HtmlContext",
+    "ImageConfigContext",
+    "LayoutRouterContext",
+    "LoadableContext",
+    "PathParamsContext",
+    "PathnameContext",
+    "RouterContext",
+    "SearchParamsContext",
+    "TemplateContext"
+  ]
+}

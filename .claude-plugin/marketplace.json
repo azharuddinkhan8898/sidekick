@@ -1,0 +1,17 @@
+{
+  "name": "sidekick",
+  "owner": {
+    "name": "Azharuddin Khan"
+  },
+  "description": "Claude Code marketplace for Sidekick: Claude inside your running React app.",
+  "plugins": [
+    {
+      "name": "sidekick",
+      "source": "./plugins/sidekick",
+      "description": "Claude inside your running React app: pick an element, send an instruction, let Claude inspect and drive the page, record and replay flows.",
+      "category": "development",
+      "keywords": ["react", "browser", "chrome-extension", "playwright", "qa", "dev-tools"],
+      "defaultEnabled": false
+    }
+  ]
+}

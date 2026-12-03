@@ -1,0 +1,21 @@
+{
+  "library": "next",
+  "version": "16.2.9",
+  "project": "~/projects/todo-next",
+  "capturedAt": "2026-10-16",
+  "contexts": [
+    "AppRouterContext",
+    "GlobalLayoutRouterContext",
+    "HeadManagerContext",
+    "HtmlContext",
+    "ImageConfigContext",
+    "LayoutRouterContext",
+    "LoadableContext",
+    "NavigationPromisesContext",
+    "PathParamsContext",
+    "PathnameContext",
+    "RouterContext",
+    "SearchParamsContext",
+    "TemplateContext"
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "library": "react-router",
+  "version": "5.3.4",
+  "react": "17.0.2",
+  "project": "~/projects/todo-app",
+  "capturedAt": "2026-10-16",
+  "values": {
+    "route": {
+      "type": "object",
+      "class": "Object",
+      "keys": {
+        "history": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "createHref": {
+              "type": "function"
+            },
+            "action": {
+              "type": "string",
+              "value": "POP"
+            },
+            "location": {
+              "type": "object",
+              "class": "Object",
+              "keys": {
+                "pathname": {
+                  "type": "string",
+                  "value": "/boards/42"
+                },
+                "search": {
+                  "type": "string",
+                  "value": ""
+                },
+                "hash": {
+                  "type": "string",
+                  "value": ""
+                },
+                "state": {
+                  "type": "undefined"
+                }
+              },
+              "methods": []
+            },
+            "push": {
+              "type": "function"
+            },
+            "replace": {
+              "type": "function"
+            },
+            "go": {
+              "type": "function"
+            },
+            "goBack": {
+              "type": "function"
+            },
+            "goForward": {
+              "type": "function"
+            },
+            "listen": {
+              "type": "function"
+            },
+            "block": {
+              "type": "function"
+            }
+          },
+          "methods": []
+        },
+        "location": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "pathname": {
+              "type": "string",
+              "value": "/boards/42"
+            },
+            "search": {
+              "type": "string",
+              "value": ""
+            },
+            "hash": {
+              "type": "string",
+              "value": ""
+            },
+            "state": {
+              "type": "undefined"
+            }
+          },
+          "methods": []
+        },
+        "match": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "path": {
+              "type": "string",
+              "value": "/boards/:id"
+            },
+            "url": {
+              "type": "string",
+              "value": "/boards/42"
+            },
+            "isExact": {
+              "type": "boolean",
+              "value": true
+            },
+            "params": {
+              "type": "object",
+              "class": "Object",
+              "keys": {
+                "id": {
+                  "type": "string",
+                  "value": "42"
+                }
+              },
+              "methods": []
+            }
+          },
+          "methods": []
+        },
+        "staticContext": {
+          "type": "object",
+          "class": "Object",
+          "keys": {},
+          "methods": []
+        }
+      },
+      "methods": []
+    },
+    "router": {
+      "type": "object",
+      "class": "Object",
+      "keys": {
+        "history": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "createHref": {
+              "type": "function"
+            },
+            "action": {
+              "type": "string",
+              "value": "POP"
+            },
+            "location": {
+              "type": "object",
+              "class": "Object",
+              "keys": {
+                "pathname": {
+                  "type": "string",
+                  "value": "/boards/42"
+                },
+                "search": {
+                  "type": "string",
+                  "value": ""
+                },
+                "hash": {
+                  "type": "string",
+                  "value": ""
+                },
+                "state": {
+                  "type": "undefined"
+                }
+              },
+              "methods": []
+            },
+            "push": {
+              "type": "function"
+            },
+            "replace": {
+              "type": "function"
+            },
+            "go": {
+              "type": "function"
+            },
+            "goBack": {
+              "type": "function"
+            },
+            "goForward": {
+              "type": "function"
+            },
+            "listen": {
+              "type": "function"
+            },
+            "block": {
+              "type": "function"
+            }
+          },
+          "methods": []
+        },
+        "location": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "pathname": {
+              "type": "string",
+              "value": "/boards/42"
+            },
+            "search": {
+              "type": "string",
+              "value": ""
+            },
+            "hash": {
+              "type": "string",
+              "value": ""
+            },
+            "state": {
+              "type": "undefined"
+            }
+          },
+          "methods": []
+        },
+        "match": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "path": {
+              "type": "string",
+              "value": "/"
+            },
+            "url": {
+              "type": "string",
+              "value": "/"
+            },
+            "params": {
+              "type": "object",
+              "class": "Object",
+              "keys": {},
+              "methods": []
+            },
+            "isExact": {
+              "type": "boolean",
+              "value": false
+            }
+          },
+          "methods": []
+        },
+        "staticContext": {
+          "type": "object",
+          "class": "Object",
+          "keys": {},
+          "methods": []
+        }
+      },
+      "methods": []
+    }
+  }
+}

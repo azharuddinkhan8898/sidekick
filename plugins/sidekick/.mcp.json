@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sidekick": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/cli/with-node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/server.js"]
+    }
+  }
+}

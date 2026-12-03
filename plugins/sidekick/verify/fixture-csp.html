@@ -1,0 +1,31 @@
+<!doctype html>
+<!--
+  Spec §15's strict-CSP page. live-check serves it with
+    Content-Security-Policy: style-src 'self'; img-src 'self'; require-trusted-types-for 'script'
+  No React, no inline styles, no innerHTML: only what the panel has to survive. The script is inline
+  (script-src is not restricted) and builds the page with DOM calls only, because Trusted Types refuses
+  string-to-HTML sinks in this page's own world.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sidekick CSP fixture</title>
+</head>
+<body>
+  <div id="root"></div>
+  <script>
+    var root = document.getElementById('root')
+    var box = document.createElement('div')
+    box.setAttribute('data-testid', 'csp-box')
+    box.textContent = 'A box with no styles but its own size'
+    box.style.width = '240px' // CSSOM is not an inline style attribute; style-src allows it
+    box.style.height = '80px'
+    box.style.background = '#2a6'
+    var button = document.createElement('button')
+    button.setAttribute('data-testid', 'csp-button')
+    button.textContent = 'Press me'
+    root.appendChild(box)
+    root.appendChild(button)
+  </script>
+</body>
+</html>

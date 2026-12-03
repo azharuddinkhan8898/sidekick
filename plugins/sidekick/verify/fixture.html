@@ -1,0 +1,67 @@
+<!doctype html>
+<!--
+  A stand-in for a real React app, served by live-check on its own 127.0.0.1 port.
+
+  It uses the real React 17 development UMD build, and passes `__source` on createElement the way
+  @babel/plugin-transform-react-jsx-source does. That means the fibers here carry a genuine
+  `_debugSource` produced by React's own code path — not a hand-faked object — which is precisely
+  what the MAIN-world probe has to be able to read.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sidekick fixture</title>
+  <style>
+    body { font: 14px -apple-system, sans-serif; margin: 0; padding: 40px; background: #f4f5f7; }
+    .card { background: #fff; border: 1px solid #dcdfe5; border-radius: 10px; padding: 18px; max-width: 420px; margin-bottom: 16px; }
+    h2 { margin: 0 0 8px; font-size: 15px; }
+    .count { font-size: 22px; font-weight: 700; }
+    button { font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid #c3c8d2; background: #fff; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <a data-testid="full-load" href="/?page=2">Next page (a full page load)</a>
+  <script src="/react.development.js"></script>
+  <script src="/react-dom.development.js"></script>
+  <script>
+    var e = React.createElement
+
+    function NewTodoInput() {
+      return e('div', { className: 'card', __source: { fileName: '/build/app/src/components/NewTodo.js', lineNumber: 17 } },
+        e('h2', null, 'New todo'),
+        e('input', { 'data-testid': 'new-todo-input', placeholder: 'What needs doing?' })
+      )
+    }
+
+    function TodoCard() {
+      // A hook chain for the probe to read — live-check's D3 check pulls it with `context --hooks`.
+      React.useState(false)
+      return e('div', {
+        className: 'card',
+        'data-testid': 'board-card',
+        __source: { fileName: '/build/app/src/components/Todo/TodoCard.js', lineNumber: 42 }
+      },
+        e('h2', null, 'Your board'),
+        e('div', { className: 'count' }, '3 left'),
+        e('button', { 'data-testid': 'add-todo' }, 'Add todo')
+      )
+    }
+
+    function Overview() {
+      return e('div', { __source: { fileName: '/build/app/src/pages/TodoList.js', lineNumber: 8 } },
+        e(TodoCard, null),
+        e(NewTodoInput, null)
+      )
+    }
+
+    ReactDOM.render(e(Overview, null), document.getElementById('root'))
+
+    // Noise for the recorder to catch. Not decoration: the whole runtime tail rides on one handshake
+    // from the MAIN world, and a live session once shipped messages with every one of those sections
+    // missing while this check passed 36/37 — because nothing here had ever asked for them.
+    console.error('a fixture error the agent should be able to read')
+    fetch('/api/deliberately-missing').catch(function () {})
+  </script>
+</body>
+</html>

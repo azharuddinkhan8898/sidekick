@@ -1,0 +1,9 @@
+#!/bin/sh
+# plugins/sidekick/cli/with-node: the exec-form entry (.mcp.json) on macOS and Linux. It hands over to
+# with-node.cmd, whose POSIX half finds Node. On Windows the same path, cli/with-node, resolves to
+# with-node.cmd itself (PATHEXT), so .mcp.json names this file on every platform.
+case "$0" in
+  */*) here="${0%/*}" ;;
+  *) here=. ;;
+esac
+exec /bin/sh "$here/with-node.cmd" "$@"

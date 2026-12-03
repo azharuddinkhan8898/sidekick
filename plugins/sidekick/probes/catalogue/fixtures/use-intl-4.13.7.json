@@ -1,0 +1,144 @@
+{
+  "library": "use-intl",
+  "version": "4.13.7",
+  "react": "19.2.8",
+  "project": "~/projects/todo-chat",
+  "capturedAt": "2026-10-16",
+  "nextIntl": "4.13.7",
+  "values": {
+    "contextValue": {
+      "type": "object",
+      "class": "Object",
+      "keys": {
+        "locale": {
+          "type": "string",
+          "value": "en"
+        },
+        "now": {
+          "type": "undefined"
+        },
+        "timeZone": {
+          "type": "string",
+          "value": "UTC"
+        },
+        "formats": {
+          "type": "undefined"
+        },
+        "messages": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "Chat": {
+              "type": "object",
+              "class": "Object",
+              "keys": {
+                "title": {
+                  "type": "string",
+                  "value": "Chat"
+                },
+                "send": {
+                  "type": "string",
+                  "value": "Send"
+                }
+              },
+              "methods": []
+            },
+            "Errors": {
+              "type": "object",
+              "class": "Object",
+              "keys": {
+                "offline": {
+                  "type": "string",
+                  "value": "Offline"
+                }
+              },
+              "methods": []
+            }
+          },
+          "methods": []
+        },
+        "onError": {
+          "type": "function"
+        },
+        "getMessageFallback": {
+          "type": "function"
+        },
+        "formatters": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "getDateTimeFormat": {
+              "type": "function"
+            },
+            "getNumberFormat": {
+              "type": "function"
+            },
+            "getPluralRules": {
+              "type": "function"
+            },
+            "getRelativeTimeFormat": {
+              "type": "function"
+            },
+            "getListFormat": {
+              "type": "function"
+            },
+            "getDisplayNames": {
+              "type": "function"
+            }
+          },
+          "methods": []
+        },
+        "cache": {
+          "type": "object",
+          "class": "Object",
+          "keys": {
+            "dateTime": {
+              "type": "object",
+              "class": "Object",
+              "keys": {},
+              "methods": []
+            },
+            "number": {
+              "type": "object",
+              "class": "Object",
+              "keys": {},
+              "methods": []
+            },
+            "message": {
+              "type": "object",
+              "class": "Object",
+              "keys": {},
+              "methods": []
+            },
+            "relativeTime": {
+              "type": "object",
+              "class": "Object",
+              "keys": {},
+              "methods": []
+            },
+            "pluralRules": {
+              "type": "object",
+              "class": "Object",
+              "keys": {},
+              "methods": []
+            },
+            "list": {
+              "type": "object",
+              "class": "Object",
+              "keys": {},
+              "methods": []
+            },
+            "displayNames": {
+              "type": "object",
+              "class": "Object",
+              "keys": {},
+              "methods": []
+            }
+          },
+          "methods": []
+        }
+      },
+      "methods": []
+    }
+  }
+}

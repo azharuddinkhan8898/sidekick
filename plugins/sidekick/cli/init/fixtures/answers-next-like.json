@@ -1,0 +1,13 @@
+{
+  "config": {
+    "name": "Todo Next",
+    "defaultEnv": "local",
+    "envs": {
+      "local": { "url": "http://localhost:3001/en", "devServer": { "command": "nvm use && bun run dev", "timeoutMs": 60000 } },
+      "staging-2": { "url": "https://staging2.example.com/en" }
+    },
+    "probes": ["sidekick:next-router", "sidekick:next-intl", "./probes/session.js"],
+    "export": { "dir": "tests/e2e", "quote": "double" }
+  },
+  "style": { "quote": "double", "indent": 2, "semi": true, "trailingComma": "all" }
+}
